@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<wayfire>
+    <plugin name="ext-toplevel-image-capture">
+        <_short>Toplevel Image Capture</_short>
+        <_long>
+            Implements the ext_foreign_toplevel_image_capture_source_manager_v1 protocol
+            for per-window screen capture in Wayfire.
+
+            Enables window-specific screen sharing via xdg-desktop-portal-wlr,
+            OBS Studio, and other capture clients. Each toplevel (window) gets its
+            own capture source with proper DMA-BUF and SHM buffer support.
+        </_long>
+        <category>Protocols</category>
+    </plugin>
+</wayfire>
